@@ -8,20 +8,29 @@ and works on GitHub Pages or opened straight from your computer. Everything
 runs in your browser: imported data is stored locally (IndexedDB) and never
 uploaded.
 
+## Clients and brands
+
+The dashboard opens on the **Clients** page, in REACH colours. Each client
+(for example BTL) holds one or more brands (BTL Medical, BTL Estética), and
+each brand has its own data, exports folder and settings. Open a brand to see
+its dashboards; they take the client's colours (BTL uses its corporate blues
+and Noto Sans). Use **+ New client** and **Edit client** to add clients and set
+their colours, and **+ Add brand** to add a brand.
+
 ## Using it
 
 1. In Meta Business Suite, open **Insights** and export each Facebook and
-   Instagram metric as a CSV. Save them in a folder with a `facebook` and an
-   `instagram` folder inside, for example:
+   Instagram metric as a CSV. Save them in the brand's folder, with a
+   `facebook` and an `instagram` folder inside, for example:
 
    ```
-   metricas/
+   BTL Medical/metricas/
      facebook/   Visualizaciones.csv, Espectadores.csv, …
      instagram/  Visualizaciones.csv, Alcance.csv, …
    ```
 
-2. Open the dashboard and select **Connect folder…**, then choose `metricas`.
-   This needs Chrome or Edge.
+2. Open the brand in the dashboard and select **Connect folder…**, then choose
+   that brand's `metricas` folder. This needs Chrome or Edge.
 3. Choose two months in the bar at the top. Every view updates to compare them.
 
 Each month, replace the CSVs in those folders with the new exports. The
@@ -48,7 +57,7 @@ instead.
 - **Data**: which months are complete, the list of imports (with Remove), and
   backup, restore and CSV export.
 
-Use one **workspace** per client (the switcher next to the title).
+Switch between a client's brands with the brand button in the top bar.
 
 ## How the numbers are calculated
 
@@ -68,11 +77,12 @@ Use one **workspace** per client (the switcher next to the title).
 
 ## Backups
 
-Your data lives in this browser only. Use **Data → Download backup** to keep a
+Your data lives in this browser only. Use **Data → Download backup** in each brand to keep a
 copy or to move to another computer, and **Restore from backup** to load it.
 Clearing your browser's site data deletes anything that isn't backed up.
 
 ## Credits
 
 Charts: charts-lib (from the chart-dashboard skill), inlined.
-Typeface: Schibsted Grotesk, SIL Open Font License 1.1, embedded.
+Typefaces: Inter, Sora and Noto Sans (Latin subsets), SIL Open Font License
+1.1, embedded.

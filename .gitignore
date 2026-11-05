@@ -1,3 +1,5 @@
 # Raw client exports — keep out of the public repo
 metricas/
 .DS_Store
+# Internal REACH analysis — never publish (the repo and its Pages site are public)
+interno/
