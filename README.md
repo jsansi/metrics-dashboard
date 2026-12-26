@@ -1,9 +1,34 @@
 # metrics-dashboard
 
+## BTL El Salvador · plataforma de rendimiento y estrategia (`index.html`)
+
+`index.html` es el panel estratégico de BTL Medical y BTL Estética (2026). Incluye
+rendimiento mensual, comparación entre meses, contenido, audiencia, competencia en
+El Salvador, tendencias, oportunidades y la estrategia de noviembre y diciembre.
+
+El código es público, pero **los datos no**: el panel lee dos archivos de
+`interno/datos/`, una carpeta excluida en `.gitignore`. En GitHub Pages el panel
+muestra «Datos no cargados».
+
+- `interno/datos/btl-metricas.js` — se genera con
+  `python -I scripts/build_btl_data.py` a partir de los CSV de Meta Business Suite
+  (`BTL */metricas/`, que no se modifican) y de las extracciones de Metricool
+  guardadas tal cual en `interno/fuentes/metricool/`.
+- `interno/datos/btl-estrategia.js` — investigación competitiva, tendencias,
+  oportunidades y plan editorial, con la fuente y la fecha de cada dato.
+
+Para actualizar: exporta los CSV nuevos, vuelve a extraer Metricool (mismas
+columnas), ajusta `TODAY` y `DATA_END` en el script, ejecútalo y recarga la
+página. La sección 11 del panel documenta las reglas de cálculo y las
+discrepancias entre fuentes.
+
+La herramienta anterior de importación de CSV (multicliente) sigue disponible en
+`importador.html`. Lo que sigue describe esa herramienta.
+
 A month-over-month performance dashboard for Facebook and Instagram, built from
 the CSV exports in Meta Business Suite.
 
-It is a single file, `index.html`. It needs no server, build step or account,
+It is a single file, `importador.html`. It needs no server, build step or account,
 and works on GitHub Pages or opened straight from your computer. Everything
 runs in your browser: imported data is stored locally (IndexedDB) and never
 uploaded.
